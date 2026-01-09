@@ -24,23 +24,23 @@ app.get("/", (req, res) => {
 });
 
 
-app.post("/api1/chat111", async (req, res) => {
-  try {
-    const response = await axios.post(
-      "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent",
-      {
-        contents: [{ parts: [{ text: req.body.prompt }] }],
-      },
-      {
-        params: { key: process.env.GEMINI_API_KEY },
-      }
-    );
+// app.post("/api1/chat111", async (req, res) => {
+//   try {
+//     const response = await axios.post(
+//       "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent",
+//       {
+//         contents: [{ parts: [{ text: req.body.prompt }] }],
+//       },
+//       {
+//         params: { key: process.env.GEMINI_API_KEY },
+//       }
+//     );
 
-    res.json({ data: response.data });
-  } catch (err) {
-    res.status(500).json({ error: err?.response?.data || err.message });
-  }
-});
+//     res.json({ data: response.data });
+//   } catch (err) {
+//     res.status(500).json({ error: err?.response?.data || err.message });
+//   }
+// });
 
 
 app.use("/uploads", express.static("uploads"));
