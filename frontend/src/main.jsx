@@ -6,9 +6,8 @@ import { CourseContextProvider } from "./context/CourseContext.jsx";
 
 
 
-// export const server = "https://test-1-6xof.onrender.com";
-//export const server = "https://course-academy.onrender.com";
-export const server="http://localhost:5000"
+
+export const server="https://lms-1-7l4t.onrender.com"
 
 
 ReactDOM.createRoot(document.getElementById("root")).render(
